@@ -1,0 +1,24 @@
+{
+  "name": "sitescape-playwright-ts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright TypeScript POM automation suite targeting https://qa.sitescape.app",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:auth": "playwright test tests/smoke/auth.smoke.spec.ts",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "auth:save": "tsx scripts/save-auth.ts",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.15.0",
+    "dotenv": "^16.5.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
